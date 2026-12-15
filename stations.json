@@ -105,7 +105,7 @@
       "websiteUrl": "https://www.105.net/sezioni/2032/music-star-michael-jackson"
     },    {
       "desc": "Mjtunes.com",
-      "imageURL": "images/stations/mjtunes.png",
+      "imageURL": "assets/images/stations/mjtunes.png",
       "isPlay": false,
       "listener": "",
       "location": "Italian",
