@@ -12,7 +12,7 @@
       "metaData": "https://stream-178.surfernetwork.com/v6x5e7s42k8uv",
       "streamURL": "https://stream-178.surfernetwork.com/v6x5e7s42k8uv",
       "websiteUrl": "",
-      "enabled": false
+      "enabled": true
     },
     {
       "desc": "NOSTALGIE MICHAEL JACKSON",
@@ -25,7 +25,8 @@
       "id": "nostargie",
       "metaData": "https://www.rmfon.pl/stacje/playlista_73.json.txt",
       "streamURL": "https://streaming.nrjaudio.fm/ou87iagk7oiu?origine=mytuner",
-      "websiteUrl": "https://tunein.com/radio/RMF-Michael-Jackson-s119849/"
+      "websiteUrl": "https://tunein.com/radio/RMF-Michael-Jackson-s119849/",
+      "enabled": true
     },
     {
       "desc": "M40 Michael Jackson",
@@ -38,7 +39,8 @@
       "id": "m40_mj",
       "metaData": "",
       "streamURL": "https://live.m40radio.fr/listen/m40-michael-jackson/m40-michael-jackson-128.mp3",
-      "websiteUrl": "https://m40radio.fr/radios/"
+      "websiteUrl": "https://m40radio.fr/radios/",
+      "enabled": true
     },
     {
       "desc": "Exclusively MJ",
@@ -51,7 +53,8 @@
       "id": "exclusive_mj",
       "metaData": "https://metadata.uber.radio/playing/api/Playing/er_Michael_Jackson",
       "streamURL": "https://streaming.exclusive.radio/er/michaeljackson/icecast.audio",
-      "websiteUrl": "https://www.exclusive.radio/"
+      "websiteUrl": "https://www.exclusive.radio/",
+      "enabled": true
     },
     {
       "desc": "24/7 MJ Radio",
@@ -64,7 +67,8 @@
       "id": "24_7_mj",
       "metaData": "https://scraper2.onlineradiobox.com/us.247mjradio?l=0",
       "streamURL": "https://stream.zeno.fm/us5et3sns0hvv",
-      "websiteUrl": "https://twentyfoursevenmjradio.yolasite.com/"
+      "websiteUrl": "https://twentyfoursevenmjradio.yolasite.com/",
+      "enabled": true
     },
     {
       "desc": "I LOVE MICHAEL",
@@ -77,7 +81,8 @@
       "id": "ilove_mj",
       "metaData": "https://api.laut.fm/station/ilove-michael-radio/current_song",
       "streamURL": "https://ilove-michael-radio.stream.laut.fm/ilove-michael-radio",
-      "websiteUrl": "https://laut.fm/ilove-michael-radio"
+      "websiteUrl": "https://laut.fm/ilove-michael-radio",
+      "enabled": true
     },
     {
       "desc": "80s80s Michael Jackson",
@@ -90,7 +95,8 @@
       "id": "80s80s",
       "metaData": "https://iris-80s80s.loverad.io/flow.json?station=156&offset=1&count=1&ts=1707476654602",
       "streamURL": "https://streams.80s80s.de/mj/mp3-192/streams.80s80s.de/",
-      "websiteUrl": "https://www.80s80s.de/streams/80s80s-jackson"
+      "websiteUrl": "https://www.80s80s.de/streams/80s80s-jackson",
+      "enabled": true
     },
     {
       "desc": "101.ru MJ",
@@ -103,7 +109,8 @@
       "id": "101ru",
       "metaData": "https://101.ru/api/channel/getTrackOnAir/52/channel/?dataFormat=json",
       "streamURL": "https://pub0101.101.ru/stream/pro/aac/64/52",
-      "websiteUrl": "https://101.ru/radio/channel/52"
+      "websiteUrl": "https://101.ru/radio/channel/52",
+      "enabled": true
     },
     {
       "desc": "Michael Jackson Music Star",
@@ -116,7 +123,8 @@
       "id": "music_star",
       "metaData": "https://www.105.net/wp-json/mediaset-mediaplayer/v1/getStreamInfo?stream=https%3A%2F%2Ficy.unitedradio.it%2Fum2908.mp3",
       "streamURL": "https://icy.unitedradio.it/um2908.mp3",
-      "websiteUrl": "https://www.105.net/sezioni/2032/music-star-michael-jackson"
+      "websiteUrl": "https://www.105.net/sezioni/2032/music-star-michael-jackson",
+      "enabled": false
     }
   ]
 }
