@@ -103,6 +103,18 @@
       "metaData": "https://www.105.net/wp-json/mediaset-mediaplayer/v1/getStreamInfo?stream=https%3A%2F%2Ficy.unitedradio.it%2Fum2908.mp3",
       "streamURL": "https://icy.unitedradio.it/um2908.mp3",
       "websiteUrl": "https://www.105.net/sezioni/2032/music-star-michael-jackson"
+    },    {
+      "desc": "Mjtunes.com",
+      "imageURL": "../img/radio.png",
+      "isPlay": false,
+      "listener": "",
+      "location": "Italian",
+      "longDesc": "Bringing the best in music from around the globe to you. All the hits for all the musical fun is related to the theme of Radio 105 Music Star Michael Jackson.",
+      "name": "Mjtunes.com",
+      "id": "music_starrrr",
+      "metaData": "https://stream-178.surfernetwork.com/v6x5e7s42k8uv",
+      "streamURL": "https://stream-178.surfernetwork.com/v6x5e7s42k8uv",
+      "websiteUrl": "https://www.105.net/sezioni/2032/music-star-michael-jackson"
     }
   ]
 }
