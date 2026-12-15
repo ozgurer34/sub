@@ -2,7 +2,7 @@
   "stations": [
     {
       "desc": "NOSTALGIE MICHAEL JACKSON",
-      "imageURL": "assets/radio/radio.png",
+      "imageURL": "assets/images/stations/radio.png",
       "isPlay": false,
       "listener": "",
       "location": "Poland",
@@ -105,7 +105,7 @@
       "websiteUrl": "https://www.105.net/sezioni/2032/music-star-michael-jackson"
     },    {
       "desc": "Mjtunes.com",
-      "imageURL": "../img/radio.png",
+      "imageURL": "assets/images/stations/radio.png",
       "isPlay": false,
       "listener": "",
       "location": "Italian",
