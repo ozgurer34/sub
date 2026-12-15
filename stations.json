@@ -11,7 +11,8 @@
       "id": "mjtunes",
       "metaData": "https://stream-178.surfernetwork.com/v6x5e7s42k8uv",
       "streamURL": "https://stream-178.surfernetwork.com/v6x5e7s42k8uv",
-      "websiteUrl": ""
+      "websiteUrl": "",
+      "enabled": false
     },
     {
       "desc": "NOSTALGIE MICHAEL JACKSON",
