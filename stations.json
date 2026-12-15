@@ -2,7 +2,7 @@
   "stations": [
     {
       "desc": "NOSTALGIE MICHAEL JACKSON",
-      "imageURL": "assets/radio/placeholder.png",
+      "imageURL": "assets/radio/radio.png",
       "isPlay": false,
       "listener": "",
       "location": "Poland",
