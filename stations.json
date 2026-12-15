@@ -15,13 +15,13 @@
     },
     {
       "desc": "NOSTALGIE MICHAEL JACKSON",
-      "imageURL": "assets/images/stations/radio.png",
+      "imageURL": "https://static.mytuner.mobi/media/tvos_radios/322/nostalgie-michael-jackson.6c1b243e.jpg",
       "isPlay": false,
       "listener": "",
       "location": "Poland",
       "longDesc": "RMF Michael Jackson is a unique internet radio station entirely dedicated to the work of Michael Jackson, the true King of Pop. Listeners have the opportunity to immerse themselves in the world of genius music that has won the hearts of millions of people around the world.",
       "name": "NOSTALGIE MICHAEL JACKSON",
-      "id": "rmf_mj",
+      "id": "nostargie",
       "metaData": "https://www.rmfon.pl/stacje/playlista_73.json.txt",
       "streamURL": "https://streaming.nrjaudio.fm/ou87iagk7oiu?origine=mytuner",
       "websiteUrl": "https://tunein.com/radio/RMF-Michael-Jackson-s119849/"
