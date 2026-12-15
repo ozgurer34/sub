@@ -88,7 +88,7 @@
       "name": "101.ru MJ",
       "id": "101ru",
       "metaData": "https://101.ru/api/channel/getTrackOnAir/52/channel/?dataFormat=json",
-      "streamURL": "https://pub0302.101.ru:8443/stream/pro/aac/64/52",
+      "streamURL": "https://pub0101.101.ru/stream/pro/aac/64/52?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJrZXkiOiJhY2JjOTZmYzg2ZjQ2NjAyZjBiYjM5N2M2MWEwODgwYSIsIklQIjoiMTU5LjE0Ni45Ni4yNDgiLCJVQSI6Ik1vemlsbGEvNS4wIChYMTE7IExpbnV4IHg4Nl82NDsgcnY6MTYyLjApIEdlY2tvLzIwMTAwMTAxIEZpcmVmb3gvMTYyLjAiLCJSZWYiOiJodHRwczovLzEwMS5ydS8iLCJ1aWRfY2hhbm5lbCI6IjUyIiwidHlwZV9jaGFubmVsIjoiY2hhbm5lbCIsInR5cGVEZXZpY2UiOiJQQyIsIkJyb3dzZXIiOiJGaXJlZm94IiwiQnJvd3NlclZlcnNpb24iOiIxNjIuMCIsIlN5c3RlbSI6IlVidW50dSAxNC4wNCBMVFMiLCJleHAiOjE3OTczNDk1ODF9.zOWdhFv8JKPl-38h5ogpF2kby371gLmxz_4KYtzDnJc",
       "websiteUrl": "https://101.ru/radio/channel/52"
     },
     {
