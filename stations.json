@@ -1,8 +1,8 @@
 {
   "stations": [
     {
-      "desc": "RMF Michael Jackson",
-      "imageURL": "../img/rmf.png",
+      "desc": "NOSTALGIE MICHAEL JACKSON",
+      "imageURL": "assets/radio/placeholder.png",
       "isPlay": false,
       "listener": "",
       "location": "Poland",
