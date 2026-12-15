@@ -110,7 +110,7 @@
       "metaData": "https://101.ru/api/channel/getTrackOnAir/52/channel/?dataFormat=json",
       "streamURL": "https://pub0101.101.ru/stream/pro/aac/64/52",
       "websiteUrl": "https://101.ru/radio/channel/52",
-      "enabled": true
+      "enabled": false
     },
     {
       "desc": "Michael Jackson Music Star",
