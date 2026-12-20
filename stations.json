@@ -16,7 +16,7 @@
     },
     {
       "desc": "M40 Michael Jackson",
-      "imageURL": "../img/M40.png",
+      "imageURL": "../img/m40.png",
       "isPlay": false,
       "listener": "",
       "location": "Paris",
