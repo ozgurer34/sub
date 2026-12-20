@@ -16,7 +16,7 @@
     },
     {
       "desc": "M40 Michael Jackson",
-      "imageURL": "../img/m40.png",
+      "imageURL": "https://logodix.com/logo/1741951.jpg",
       "isPlay": false,
       "listener": "",
       "location": "Paris",
