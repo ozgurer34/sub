@@ -2,7 +2,7 @@
   "stations": [
     {
       "desc": "Mjtunes.com",
-      "imageURL": "https://logodix.com/logo/1741951.jpg",
+      "imageURL": "https://raw.githubusercontent.com/ozgurer34/sub/refs/heads/main/mjtunes.png",
       "isPlay": false,
       "listener": "",
       "location": "",
@@ -16,7 +16,7 @@
     },
     {
       "desc": "M40 Michael Jackson",
-      "imageURL": "https://logodix.com/logo/1741951.jpg",
+      "imageURL": "../img/M40.png",
       "isPlay": false,
       "listener": "",
       "location": "Paris",
