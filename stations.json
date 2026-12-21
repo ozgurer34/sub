@@ -96,7 +96,7 @@
       "metaData": "https://www.rmfon.pl/stacje/playlista_73.json.txt",
       "streamURL": "https://streaming.nrjaudio.fm/ou87iagk7oiu?origine=mytuner",
       "websiteUrl": "https://tunein.com/radio/RMF-Michael-Jackson-s119849/",
-      "enabled": true
+      "enabled": false
     },
     {
       "desc": "101.ru MJ",
