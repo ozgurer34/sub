@@ -57,7 +57,7 @@
       "enabled": true
     },
     {
-      "desc": "I LOVE MICHAEL",
+      "desc": "I Love Michael",
       "imageURL": "../img/IloveMicael.png",
       "isPlay": false,
       "listener": "",
@@ -85,7 +85,7 @@
       "enabled": true
     },
         {
-      "desc": "NOSTALGIE MICHAEL JACKSON",
+      "desc": "Nostalgie Michael Jackson",
       "imageURL": "https://static.mytuner.mobi/media/tvos_radios/322/nostalgie-michael-jackson.6c1b243e.jpg",
       "isPlay": false,
       "listener": "",
@@ -113,7 +113,7 @@
       "enabled": true
     },
         {
-      "desc": "MICHAELS RADIO STORY CHANNEL",
+      "desc": "Michaels Radio Story Channel",
       "imageURL": "https://static.mytuner.mobi/media/tvos_radios/635/the-michael-jackson-radio-story.1ef615f2.png",
       "isPlay": false,
       "listener": "",
