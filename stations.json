@@ -93,10 +93,10 @@
       "longDesc": "RMF Michael Jackson is a unique internet radio station entirely dedicated to the work of Michael Jackson, the true King of Pop. Listeners have the opportunity to immerse themselves in the world of genius music that has won the hearts of millions of people around the world.",
       "name": "Nostalgie Michael Jackson",
       "id": "nostargie",
-      "metaData": "https://www.rmfon.pl/stacje/playlista_73.json.txt",
+      "metaData": "https://www.nostalgie.fr/onair.json",
       "streamURL": "https://streaming.nrjaudio.fm/ou87iagk7oiu?origine=mytuner",
       "websiteUrl": "https://tunein.com/radio/RMF-Michael-Jackson-s119849/",
-      "enabled": false
+      "enabled": true
     },
     {
       "desc": "101.ru MJ",
